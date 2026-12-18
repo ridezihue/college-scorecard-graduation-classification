@@ -1,0 +1,12 @@
+# Dataset mentah (ukuran besar, unduh dari sumber resmi)
+dataset/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Lain-lain
+.DS_Store
